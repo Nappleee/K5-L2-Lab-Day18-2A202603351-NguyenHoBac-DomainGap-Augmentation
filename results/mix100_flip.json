@@ -1,0 +1,81 @@
+{
+  "name": "mix100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lat ngang xac suat 0.5 giup giam phu thuoc huong xe va vi tri le duong so voi mix100.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 68,
+  "labels": "45741c0f9aad",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 8,
+        "fp": 9,
+        "ap50": 30.7,
+        "recall": 36.4,
+        "precision": 47.1
+      },
+      "car": {
+        "support": 107,
+        "tp": 63,
+        "fp": 14,
+        "ap50": 65.4,
+        "recall": 58.9,
+        "precision": 81.8
+      },
+      "all": {
+        "support": 129,
+        "tp": 71,
+        "fp": 23,
+        "ap50": 48.1,
+        "recall": 55.0,
+        "precision": 75.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 96.0,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 98.0,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Them mosaic 0.5 vao mix100_flip de thu do ben voi ty le va boi canh cua vat the nho.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Giam synthetic tu 200 xuong 100 de giam ap dao mien mo phong trong cung ngan sach buoc.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
