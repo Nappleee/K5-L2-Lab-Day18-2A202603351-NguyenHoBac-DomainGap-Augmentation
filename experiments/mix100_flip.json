@@ -1,0 +1,14 @@
+{
+  "note": "Lat ngang xac suat 0.5 giup giam phu thuoc huong xe va vi tri le duong so voi mix100.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

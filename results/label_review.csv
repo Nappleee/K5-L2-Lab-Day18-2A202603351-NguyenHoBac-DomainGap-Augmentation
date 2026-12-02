@@ -1,0 +1,51 @@
+split,image,action,prelabel_index,class,bounds,reason
+test,r011.jpg,remove,7,person,"332,130,352,179",cyclist/rider excluded
+test,r011.jpg,remove,9,person,"288,139,302,176",cyclist/rider excluded
+test,r011.jpg,add,,person,"219,147,229,171",visible pedestrian missed by prelabel
+test,r012.jpg,remove,3,person,"79,141,93,181",cyclist/rider excluded
+test,r014.jpg,remove,1,person,"58,153,68,172",cyclist/rider excluded
+test,r018.jpg,remove,2,person,"66,151,77,171",cyclist/rider excluded
+test,r019.jpg,remove,9,car,"0,274,182,300",hood of camera vehicle
+test,r025.jpg,remove,2,person,"50,150,66,180",cyclist/rider excluded
+test,r028.jpg,edit,6,car,"252,139,322,164",tighten visible extent / separate occlusion
+test,r028.jpg,remove,12,car,"15,143,27,173",duplicate box
+test,r028.jpg,remove,15,person,"28,144,42,173",cyclist/rider excluded
+test,r029.jpg,remove,0,person,"321,135,347,185",cyclist/rider excluded
+test,r030.jpg,remove,2,car,"3,273,228,300",hood of camera vehicle
+test,r031.jpg,remove,3,person,"380,136,398,176",cyclist/rider excluded
+test,r032.jpg,remove,10,car,"407,143,437,161",duplicate box
+test,r033.jpg,remove,2,person,"26,149,43,190",cyclist/rider excluded
+test,r034.jpg,remove,1,person,"117,144,128,175",cyclist/rider excluded
+train,r045.jpg,remove,7,car,"171,268,427,300",hood of camera vehicle
+train,r047.jpg,remove,5,car,"76,269,344,300",hood of camera vehicle
+train,r047.jpg,remove,6,car,"0,269,243,300",hood of camera vehicle
+train,r048.jpg,edit,1,car,"7,137,23,177",tighten visible extent / separate occlusion
+train,r049.jpg,remove,3,car,"63,269,330,300",hood of camera vehicle
+train,r050.jpg,remove,2,car,"29,269,295,300",hood of camera vehicle
+train,r050.jpg,remove,3,car,"171,269,438,300",hood of camera vehicle
+train,r053.jpg,remove,2,car,"122,270,391,300",hood of camera vehicle
+train,r053.jpg,remove,3,car,"29,270,296,300",hood of camera vehicle
+train,r054.jpg,remove,4,car,"212,269,419,300",hood of camera vehicle
+train,r054.jpg,remove,5,car,"61,268,296,300",hood of camera vehicle
+train,r056.jpg,remove,1,car,"3,270,253,300",hood of camera vehicle
+train,r056.jpg,remove,2,car,"87,269,356,300",hood of camera vehicle
+train,r058.jpg,edit,5,person,"340,120,354,164",tighten visible extent / separate occlusion
+train,r058.jpg,remove,6,car,"51,271,320,300",hood of camera vehicle
+train,r058.jpg,remove,7,car,"161,271,427,300",hood of camera vehicle
+train,r058.jpg,add,,person,"325,121,340,164",visible pedestrian missed by prelabel
+train,r058.jpg,add,,person,"372,120,385,161",visible pedestrian missed by prelabel
+train,r060.jpg,remove,1,car,"40,268,308,300",hood of camera vehicle
+train,r061.jpg,remove,2,car,"42,270,304,300",hood of camera vehicle
+train,r061.jpg,remove,3,car,"147,269,411,300",hood of camera vehicle
+train,r062.jpg,remove,2,car,"40,267,307,300",hood of camera vehicle
+train,r062.jpg,remove,3,car,"160,266,426,300",hood of camera vehicle
+train,r064.jpg,remove,6,car,"47,268,308,300",hood of camera vehicle
+train,r064.jpg,remove,7,car,"172,268,438,300",hood of camera vehicle
+train,r066.jpg,remove,2,car,"76,268,342,300",hood of camera vehicle
+train,r066.jpg,remove,3,car,"1,268,244,300",hood of camera vehicle
+train,r067.jpg,remove,5,car,"160,268,426,300",hood of camera vehicle
+train,r067.jpg,remove,6,car,"64,268,330,300",hood of camera vehicle
+train,r068.jpg,remove,9,car,"70,269,312,300",hood of camera vehicle
+train,r068.jpg,remove,10,car,"214,270,419,300",hood of camera vehicle
+train,r069.jpg,remove,12,car,"126,268,390,300",hood of camera vehicle
+train,r077.jpg,remove,6,car,"227,124,287,173",duplicate box
